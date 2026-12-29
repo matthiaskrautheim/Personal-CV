@@ -122,3 +122,27 @@ html[lang="de"] .lang [data-set-lang="de"],html[lang="en"] .lang [data-set-lang=
  .section--dark h2{color:#000}
  body{font-size:11pt}
 }
+
+/* Maintenance 2027: accessible controls, navigation, and reflow */
+:root{--magenta:#A63B70}
+.lang button{min-width:44px;min-height:44px}
+.btn{min-height:44px}
+.section--dark :focus-visible,.footer :focus-visible{outline-color:#fff}
+.legal{overflow-wrap:anywhere}
+.footer__inner{flex-wrap:wrap}
+.nav a{padding:10px 0}
+@media (max-width:900px){
+ .topbar{position:relative}
+ .topbar__inner{height:auto;min-height:64px;flex-wrap:wrap;gap:8px 16px;padding-top:8px;padding-bottom:8px}
+ .nav{display:flex;order:3;flex:0 0 100%;flex-wrap:wrap;gap:4px 16px;margin-left:0}
+ .nav a{padding:8px 0}
+ .topbar__inner--legal .nav{order:3}
+ html{scroll-padding-top:12px}
+}
+@media (max-width:360px){
+ .wrap,.legal{padding-left:16px;padding-right:16px}
+ .hero h1{font-size:36px}
+ .role{padding:14px}
+ .job{padding-left:20px}
+}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
